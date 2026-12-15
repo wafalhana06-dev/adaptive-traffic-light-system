@@ -1,0 +1,11 @@
+SITUS SIMULASI 3D PROTOTIPE (satu file, tanpa build)
+
+Isi: index.html. Satu-satunya dependensi luar adalah three.js dari cdnjs.cloudflare.com, jadi pengunjung perlu internet.
+Tidak ada data pribadi, login, atau penyimpanan di halaman ini.
+
+Cara membuatnya publik (pilih satu):
+1. Netlify Drop: buka app.netlify.com/drop, seret folder web_publik ke halaman itu. Kamu mendapat alamat publik.
+2. GitHub Pages: buat repositori publik, unggah index.html, lalu di Settings > Pages pilih cabang main dan folder root.
+3. Cloudflare Pages atau Vercel: buat proyek baru, unggah folder ini sebagai situs statis tanpa perintah build.
+
+Setelah terbit, buka alamatnya di jendela privat dan di ponsel untuk memastikan semua orang bisa mengaksesnya.
